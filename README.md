@@ -1,4 +1,4 @@
-# 🛒 DataApp -- Lista do Mercado Inteligente
+# 🛒 DataApp | Lista do Mercado Inteligente
 
 Aplicação desenvolvida em Python e Streamlit para organizar compras e
 gerar sugestões inteligentes de reposição de produtos com base no
@@ -93,17 +93,17 @@ revisar as informações extraídas.
 
 ## 🛠️ Tecnologias utilizadas
 
-  Tecnologia          Aplicação no projeto
-  ------------------- ------------------------------------------------------------
-  Python              Linguagem principal da aplicação.
-  Streamlit           Desenvolvimento da interface e autenticação.
-  Pandas              Manipulação e organização dos dados.
-  SQL                 Consultas, agrupamentos e análise do histórico de compras.
-  SQLite              Armazenamento dos registros de compras.
-  SQLAlchemy          Conexão com o banco de dados.
-  Google Gemini       Extração de informações de notas fiscais.
-  Google Gen AI SDK   Integração entre Python e Gemini.
-  Python-dotenv       Gerenciamento das variáveis de ambiente.
+| Tecnologia | Aplicação no projeto |
+|------------|----------------------|
+| Python | Linguagem principal da aplicação. |
+| Streamlit | Desenvolvimento da interface e autenticação. |
+| Pandas | Manipulação e organização dos dados. |
+| SQL | Consultas, agrupamentos e análise do histórico de compras. |
+| SQLite | Armazenamento dos registros de compras. |
+| SQLAlchemy | Conexão com o banco de dados. |
+| Google Gemini | Extração de informações de notas fiscais. |
+| Google Gen AI SDK | Integração entre Python e Gemini. |
+| Python-dotenv | Gerenciamento das variáveis de ambiente. |
 
 ## 📁 Estrutura do projeto
 
@@ -279,11 +279,11 @@ arquivos CSV.
 
 O arquivo deve possuir as seguintes colunas:
 
-  Coluna            Descrição          Exemplo
-  ----------------- ------------------ ------------
-  `dt_compra`       Data da compra     2026-01-05
-  `produto`         Nome do produto    Arroz
-  `valor_produto`   Valor do produto   24.90
+| Coluna | Descrição | Exemplo |
+|--------|-----------|---------|
+| `dt_compra` | Data da compra | 2026-01-05 |
+| `produto` | Nome do produto | Arroz |
+| `valor_produto` | Valor do produto | 24.90 |
 
 Exemplo de conteúdo:
 
